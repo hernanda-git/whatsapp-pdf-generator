@@ -1,0 +1,7 @@
+node_modules/
+*.pdf
+.DS_Store
+npm-debug.log*
+.env
+test.pdf
+*.log

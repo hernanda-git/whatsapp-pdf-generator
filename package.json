@@ -1,0 +1,20 @@
+{
+  "name": "whatsapp-pdf-generator",
+  "version": "1.0.0",
+  "description": "Auto-generate and send PDF documents from WhatsApp messages via OpenClaw",
+  "main": "scripts/generate-pdf.js",
+  "scripts": {
+    "test": "node scripts/generate-pdf.js --name 'Test User' --output test.pdf"
+  },
+  "keywords": [
+    "openclaw",
+    "whatsapp",
+    "pdf",
+    "automation"
+  ],
+  "author": "Hernanda",
+  "license": "MIT",
+  "dependencies": {
+    "pdfkit": "^0.15.0"
+  }
+}
